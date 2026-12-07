@@ -1,7 +1,7 @@
 <!-- ═══════════════════════  PROFILE · POURNIMA KAMBLE · AI ENGINEER  ═══════════════════════ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1020,40:1E1B4B,75:2563EB,100:14B8A6&height=260&section=header&text=Pournima%20Kamble&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Agentic%20AI&descSize=20&descAlignY=62&animation=twinkling&stroke=14B8A6&strokeWidth=1" alt="Pournima Kamble · AI Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,40:1E1B4B,75:2563EB,100:14B8A6&height=240&section=header&text=Pournima%20Kamble&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Agentic%20AI&descSize=20&descAlignY=56&animation=fadeIn" alt="Pournima Kamble · AI Engineer" />
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@ me = AIEngineer()
 ### 🧠 How I build AI systems
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q([❓ Question]) --> R{🧭 Router}
     R -->|needs knowledge| RET[🔎 Hybrid retrieval<br/>+ reranking]
     R -->|needs action| TOOLS[🛠️ MCP tools<br/>& agents]
@@ -153,8 +153,8 @@ flowchart LR
 
 ### 📄 Research
 
-> **AI Curriculum Alignment Using Labor-Market Analytics and NLP**
-> *Pournima Kamble* · IEEE ISEC 2026, Princeton University
+> **AI Curriculum Alignment Using Labor-Market Analytics and NLP**<br>
+> *Pournima Kamble* · IEEE ISEC 2026, Princeton University<br>
 > TF-IDF and ontology-based analysis that compares labor-market skill signals with curriculum coverage to surface alignment gaps.
 
 ---
@@ -162,11 +162,14 @@ flowchart LR
 ### 📈 Telemetry
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pournima2413&show_icons=true&hide_border=true&count_private=true&bg_color=0B1020&title_color=14B8A6&text_color=CBD5E1&icon_color=2563EB" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=pournima2413&hide_border=true&background=0B1020&ring=2563EB&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E293B" height="165" alt="GitHub streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pournima2413&theme=tokyonight" width="100%" alt="GitHub profile details" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pournima2413&bg_color=0B1020&color=CBD5E1&line=14B8A6&point=2563EB&area=true&area_color=2563EB&hide_border=true" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pournima2413&theme=tokyonight" height="165" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pournima2413&theme=tokyonight" height="165" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pournima2413&hide_border=true&background=0B1020&ring=2563EB&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E293B" height="165" alt="GitHub streak" />
 </p>
 
 ---
